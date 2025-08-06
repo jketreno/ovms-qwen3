@@ -1,0 +1,149 @@
+# Large model directories - DO NOT COMMIT
+models/
+logs/
+hf_cache/
+
+# Environment configuration - contains user/group IDs
+.env
+*.env
+.env.*
+
+# Docker volumes and data
+docker-data/
+volumes/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# Logs and debugging
+*.log
+*.out
+*.err
+debug.log
+error.log
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker development files (keep production docker files)
+docker-compose.override.yml
+docker-compose.dev.yml
+Dockerfile.dev
+
+# Test outputs and screenshots
+test_output/
+screenshots/
+*.png
+*.jpg
+*.jpeg
+*.gif
+!docs/*.png
+!docs/*.jpg
+!docs/*.jpeg
+!docs/*.gif
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# HuggingFace cache (if downloaded locally)
+.cache/
+transformers_cache/
+huggingface_cache/
+
+# Model downloads (if using local downloads)
+downloads/
+checkpoints/
+
+# Generated documentation
+docs/_build/
+site/
+
+# Configuration overrides
+config.local.json
+settings.local.json
+
+# API keys and secrets (if any config files contain them)
+secrets/
+keys/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local development overrides
+docker-compose.local.yml
+.env.local
+.env.development
+.env.production
+
+# Performance and monitoring data
+*.prof
+*.pstats
+monitoring/
+
+# Generated test data
+test_data/
+sample_outputs/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# Local scripts that shouldn't be shared
+run_local.sh
+debug.sh
+local_*.sh

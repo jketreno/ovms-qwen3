@@ -1,0 +1,64 @@
+# Large model directories
+models/
+logs/
+hf_cache/
+
+# Git and version control
+.git/
+.gitignore
+
+# Environment and config files
+.env
+*.env
+.env.*
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
+
+# Docker related
+.dockerignore
+Dockerfile.*
+docker-compose.*.yml
+
+# Test output
+test_output/
+screenshots/
+
+# Backup files
+*.bak
+*.backup
